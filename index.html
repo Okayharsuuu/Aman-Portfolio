@@ -202,7 +202,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .mine{border:1px solid rgba(90,169,255,.35);background:rgba(90,169,255,.07);border-radius:16px;padding:18px 20px}
 .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px}
 .flow span{font-family:var(--mono);font-size:12.5px;border:1px solid var(--line-2);border-radius:8px;padding:6px 9px;background:var(--panel);color:var(--text)}
-.flow i{font-style:normal;color:var(--faint);font-size:13px}
+.flow .step{display:flex;align-items:center;gap:6px}
+.flow i{display:flex;flex-direction:column;align-items:center;font-style:normal;color:var(--faint);font-size:12px;line-height:1.1}
+.flow em{font-style:normal}
+.flow b{font-weight:400;font-size:17px;color:var(--blue)}
 .hard{display:grid;gap:14px}
 .hard div{border-left:2px solid var(--line-2);padding-left:14px}
 .hard b{display:block;font-weight:600;margin-bottom:2px}
@@ -367,11 +370,11 @@ section.block{padding-top:120px}
     <div class="sec-head"><h2>Toolkit</h2><p>Sorted by which part of the robot it touches.</p></div>
     <div class="kit">
       <div><h3>Mechanical</h3><small>Frames, mounts, enclosures</small><ul><li><img src="assets/skills/dassaultsystemes.svg" alt="" loading="lazy">SolidWorks</li><li><img src="assets/skills/autodesk.svg" alt="" loading="lazy">Fusion 360</li><li>3D printing</li><li>Laser cutting</li><li>Hardware assembly</li></ul></div>
-      <div><h3>Electronics &amp; firmware</h3><small>Boards, sensors, motors</small><ul><li><img src="assets/skills/espressif.svg" alt="" loading="lazy">ESP32</li><li><img src="assets/skills/arduino.svg" alt="" loading="lazy">Arduino</li><li><img src="assets/skills/raspberrypi.svg" alt="" loading="lazy">Raspberry Pi</li><li><img src="assets/skills/nvidia.svg" alt="" loading="lazy">NVIDIA Jetson</li><li>IMUs</li><li>GPS NEO-6M</li><li>RPLIDAR</li><li>Motor drivers &amp; encoders</li><li><img src="assets/skills/ros.svg" alt="" loading="lazy">micro-ROS</li></ul></div>
-      <div><h3>Robotics software</h3><small>Mapping, navigation, flight</small><ul><li><img src="assets/skills/ros.svg" alt="" loading="lazy">ROS 2 Humble</li><li><img src="assets/skills/ros.svg" alt="" loading="lazy">Nav2</li><li><img src="assets/skills/ros.svg" alt="" loading="lazy">SLAM Toolbox</li><li><img src="assets/skills/ros.svg" alt="" loading="lazy">RViz</li><li>PX4</li><li>ArduPilot</li><li>QGroundControl</li><li>Genesis</li></ul></div>
-      <div><h3>Perception</h3><small>Seeing and measuring</small><ul><li><img src="assets/skills/opencv.svg" alt="" loading="lazy">OpenCV</li><li><img src="assets/skills/opencv.svg" alt="" loading="lazy">ArUco</li><li><img src="assets/skills/ultralytics.svg" alt="" loading="lazy">YOLOv8</li><li><img src="assets/skills/meta.svg" alt="" loading="lazy">SAM2</li><li><img src="assets/skills/intel.svg" alt="" loading="lazy">MiDaS depth</li><li><img src="assets/skills/opencv.svg" alt="" loading="lazy">Optical flow</li><li><img src="assets/skills/gstreamer.svg" alt="" loading="lazy">GStreamer</li></ul></div>
-      <div><h3>Control &amp; simulation</h3><small>Making it behave</small><ul><li><img src="assets/skills/matlab.svg" alt="" loading="lazy">MATLAB</li><li><img src="assets/skills/matlab.svg" alt="" loading="lazy">Simulink</li><li>PID</li><li>Kinematics</li><li>Quaternions</li><li><img src="assets/skills/unity.svg" alt="" loading="lazy">Unity (VR)</li></ul></div>
-      <div><h3>Languages &amp; tools</h3><small>Everyday</small><ul><li><img src="assets/skills/python.svg" alt="" loading="lazy">Python</li><li><img src="assets/skills/cplusplus.svg" alt="" loading="lazy">C / C++</li><li><img src="assets/skills/csharp.svg" alt="" loading="lazy">C#</li><li><img src="assets/skills/ubuntu.svg" alt="" loading="lazy">Ubuntu Linux</li><li><img src="assets/skills/git.svg" alt="" loading="lazy">Git</li><li><img src="assets/skills/latex.svg" alt="" loading="lazy">LaTeX</li></ul></div>
+      <div><h3>Electronics &amp; firmware</h3><small>Boards, sensors, motors</small><ul><li><img src="assets/skills/espressif.svg" alt="" loading="lazy">ESP32</li><li><img src="assets/skills/arduino.svg" alt="" loading="lazy">Arduino</li><li><img src="assets/skills/raspberrypi.svg" alt="" loading="lazy">Raspberry Pi</li><li><img src="assets/skills/nvidia.svg" alt="" loading="lazy">NVIDIA Jetson</li><li>Pluto 1.2 (MagisV2)</li><li>IMUs</li><li>GPS NEO-6M</li><li>RPLIDAR</li><li>Motor drivers &amp; encoders</li><li><img src="assets/skills/ros.svg" alt="" loading="lazy">micro-ROS</li></ul></div>
+      <div><h3>Robotics software</h3><small>Mapping, navigation, flight</small><ul><li><img src="assets/skills/ros.svg" alt="" loading="lazy">ROS 2 Humble</li><li><img src="assets/skills/ros.svg" alt="" loading="lazy">Nav2</li><li><img src="assets/skills/ros.svg" alt="" loading="lazy">SLAM Toolbox</li><li><img src="assets/skills/ros.svg" alt="" loading="lazy">RViz</li><li>PX4</li><li>ArduPilot</li><li>QGroundControl</li><li>Genesis</li><li>Gazebo</li><li>SITL simulation</li></ul></div>
+      <div><h3>Perception</h3><small>Seeing and measuring</small><ul><li><img src="assets/skills/opencv.svg" alt="" loading="lazy">OpenCV</li><li><img src="assets/skills/opencv.svg" alt="" loading="lazy">ArUco</li><li><img src="assets/skills/ultralytics.svg" alt="" loading="lazy">YOLOv8</li><li><img src="assets/skills/meta.svg" alt="" loading="lazy">SAM2</li><li><img src="assets/skills/intel.svg" alt="" loading="lazy">MiDaS depth</li><li>AprilTag</li><li>Camera calibration</li><li><img src="assets/skills/opencv.svg" alt="" loading="lazy">Optical flow</li><li><img src="assets/skills/gstreamer.svg" alt="" loading="lazy">GStreamer</li></ul></div>
+      <div><h3>Control &amp; simulation</h3><small>Making it behave</small><ul><li><img src="assets/skills/matlab.svg" alt="" loading="lazy">MATLAB</li><li><img src="assets/skills/matlab.svg" alt="" loading="lazy">Simulink</li><li>PID</li><li>Kinematics</li><li>Quaternions</li><li>Kalman filter</li><li><img src="assets/skills/unity.svg" alt="" loading="lazy">Unity (VR)</li></ul></div>
+      <div><h3>Languages &amp; tools</h3><small>Everyday</small><ul><li><img src="assets/skills/python.svg" alt="" loading="lazy">Python</li><li><img src="assets/skills/cplusplus.svg" alt="" loading="lazy">C / C++</li><li><img src="assets/skills/csharp.svg" alt="" loading="lazy">C#</li><li><img src="assets/skills/ubuntu.svg" alt="" loading="lazy">Ubuntu Linux</li><li><img src="assets/skills/git.svg" alt="" loading="lazy">Git</li><li><img src="assets/skills/docker.svg" alt="" loading="lazy">Docker</li><li><img src="assets/skills/latex.svg" alt="" loading="lazy">LaTeX</li></ul></div>
     </div>
   </div>
 </section>
@@ -401,7 +404,7 @@ section.block{padding-top:120px}
 
 <script>
 /* ---------- data ---------- */
-const WORKED=[['clarity','Clarity Lab','IIT Jodhpur'],['ihfc','IHFC','IIT Delhi'],['vitachyon','ViTachyon Robotics',''],['isro','ISRO','IROC-U 2026'],['robotics-society','Robotics Society','IIT Jodhpur']];
+const WORKED=[['clarity','Clarity Lab','IIT Jodhpur'],['ihfc','IHFC','IIT Delhi'],['vitachyon','ViTachyon Robotics',''],['isro','ISRO','IROC-U 2026'],['robotics-society','Robotics Society','IIT Jodhpur'],['interiit','Inter IIT Tech Meet','15.0'],['drona','Drona Aviation','Swarm problem statement']];
 const WORDS=['autonomous robots','aerial robotics','computer vision','mechatronics'];
 const SLOT=`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg>`;
 const VSLOT=`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>`;
@@ -416,7 +419,7 @@ const PROJECTS=[
  stats:[['4','drones flying together'],['1–3 cm','tracking error on real drones (RMS)'],['under 1 cm','on-board estimate vs camera'],['2','formations: line and circle']],
  problem:'Drona Aviation asked for a swarm of Pluto drones that flies set formations in step: a line with a wave running along it, and a circle doing the same. It had to work in simulation and on real drones, correct its own drift, keep the drones apart and fail safely. Indoors there is no GPS, the IMU loses position within seconds, the barometer and compass wander, and the stock firmware was not built for this.',
  built:'One overhead camera reads an AprilTag on each drone. A laptop plans the paths, keeps the drones in step and sends each one its position fix and next waypoint over Wi-Fi. On the drone, our rebuilt MagisV2 firmware combines those fixes with its own IMU and barometer and flies the path itself.',
- flow:['overhead camera','30 fps, 1080p','AprilTag pose','position and heading','laptop: plan, sync, safety','MSP over Wi-Fi','firmware: Kalman fusion','position and velocity loops','motors'],
+ flow:['overhead camera','~30 fps, 1080p','AprilTag pose','~position and heading','laptop: plan, sync, safety','~MSP over Wi-Fi','firmware: Kalman fusion','position and velocity loops','motors'],
  mine:['Camera localization: finding each drone and its heading from the overhead camera','Simulation of the swarm before flying the real drones','Safety features for the swarm','The hardware side of the drones'],
  hard:[
   ['Camera fixes arrive late','A fix reaches the drone about 100 ms after the picture is taken. The drone applies it at the moment of capture and replays its own motion forward to now.'],
@@ -434,7 +437,7 @@ const PROJECTS=[
  stats:[['4','person team'],['22 ms','head turn to gimbal command'],['3','AI models running on one Jetson'],['2','ways to look: camera or passthrough']],
  problem:'Someone checking a building or an area behind cover needs to know one thing first: where are the people? A drone can get a camera there, but a flat video on a screen still leaves the operator working out direction and distance in their head. We wanted the drone\'s view to feel like your own eyes, and every person it finds to show up in your own space, at the right direction and distance.',
  built:'A drone with a SIYI A8 mini gimbal camera and an NVIDIA Jetson on board, and a Unity app on a Meta Quest 3. In camera mode the drone\'s live video fills the headset and the gimbal turns with your head. In passthrough mode you see your real surroundings, with a green outline and a distance label on every person the drone detects, placed where they actually are.',
- flow:['A8 mini camera','RTSP H.265','Jetson: YOLOv8 tracking','SAM2 + optical flow','MiDaS depth','HTTP over Tailscale','Quest 3 app','head angles, UDP','gimbal follows your head'],
+ flow:['A8 mini camera','~RTSP H.265','Jetson: YOLOv8 tracking','SAM2 + optical flow','MiDaS depth','~HTTP over Tailscale','Quest 3 app','~head angles, UDP','gimbal follows your head'],
  mine:['Assembled the drone hardware and mounted the camera and Jetson','Modelled the mounts and parts in CAD','Did the hardware and software integration: camera link, gimbal control, video stream and the network between drone and headset','Worked across the rest of the system with the team, from the detection pipeline to the headset app'],
  hard:[
   ['Three heavy models on one small computer','YOLOv8, SAM2 and MiDaS can\'t all run every frame on a Jetson. Each one runs in its own thread at its own rate, and the headset always gets the latest result, so the video never waits on a model.'],
@@ -455,7 +458,7 @@ const PROJECTS=[
  stats:[['3 days','to the first SLAM map'],['5 days','to fully autonomous navigation'],['50 Hz','wheel speed loop on the ESP32'],['1','command starts the whole robot']],
  problem:'Build a full autonomous mobile robot from scratch, fast, as practice for taking an end-to-end hardware problem statement from parts on a table to a working robot.',
  built:'A T-slot aluminium chassis with 3D-printed wheel and LiDAR mounts. An RPLIDAR A1 feeds a Raspberry Pi running ROS 2 Humble with SLAM Toolbox and Nav2. The Pi talks to an ESP32 over Wi-Fi through micro-ROS, and the ESP32 runs the wheel speed control and reads the encoders.',
- flow:['RPLIDAR A1','/scan','Pi: SLAM Toolbox + Nav2','/cmd_vel','diff drive node','micro-ROS, Wi-Fi','ESP32: PID + encoders','Cytron driver','motors'],
+ flow:['RPLIDAR A1','~/scan','Pi: SLAM Toolbox + Nav2','~/cmd_vel','diff drive node','~micro-ROS, Wi-Fi','ESP32: PID + encoders','Cytron driver','motors'],
  mine:['Assembled the robot hardware','Designed the mounts and parts in CAD','Set up SLAM Toolbox and the ROS 2 side on the Pi','Built the maps and got Nav2 navigating on them'],
  hard:[
   ['Odometry over Wi-Fi','Wheel data arrives late and unevenly over Wi-Fi. Odometry uses timestamps from the ESP32 instead of arrival time, so delay doesn\'t bend the map.'],
@@ -473,7 +476,7 @@ const PROJECTS=[
  stats:[['2-DOF','gimbal holding the target in frame'],['Live','tracking data streamed over UDP'],['Real time','interception running in Simulink'],['5','person team']],
  problem:'Missile guidance is usually taught as equations and plots. We wanted to see it work against something real: a physical tracker that follows an actual moving target, driving a guidance simulation as it happens.',
  built:'A camera mounted on a 2-DOF gimbal tracks an ArUco marker standing in for the target and keeps it in frame. The tracker streams the target\'s position over UDP to Simulink, which runs the missile\'s guidance and shows, in real time, how it would intercept that target.',
- flow:['camera','ArUco detection','2-DOF gimbal keeps the target centred','target position, UDP','Simulink guidance','live interception plot'],
+ flow:['camera','ArUco detection','2-DOF gimbal keeps the target centred','~target position, UDP','Simulink guidance','live interception plot'],
  mine:null,hard:null,
  media:[['slot','The gimbal tracker'],['slot','Simulink interception view'],['video','Tracking demo']],
  links:[]},
@@ -487,7 +490,7 @@ const PROJECTS=[
  stats:[['ESP32','reads the GPS and sends it on'],['NEO-6M','GPS module'],['Live','location on the website'],['Offline','points cached when the link drops']],
  problem:'Cycles get moved, borrowed and lost. We wanted to always know where ours was, without a bulky box that makes it obvious there is a tracker on it.',
  built:'An ESP32 with a NEO-6M GPS module, fitted into a small space on the cycle itself. The ESP32 reads the position and sends it to a website, where we could see the cycle on a map. When the connection dropped, points were cached on the device and sent once it came back, so the route had no gaps.',
- flow:['NEO-6M GPS','ESP32','Wi-Fi','website: live location and route'],
+ flow:['NEO-6M GPS','ESP32','~Wi-Fi','website: live location and route'],
  mine:null,
  hard:[['Fitting it on the cycle','Everything had to fit in a small, hidden space on the frame and still get a clear view of the sky for the GPS.'],['Gaps in the route','Coordinates are cached on the ESP32 while it\'s offline and uploaded after, so the route stays complete.']],
  media:[['slot','The tracker fitted on the cycle'],['slot','Live location on the website']],
@@ -524,6 +527,15 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
 }));
 
 /* ---------- drawer ---------- */
+function flowHTML(steps){
+  let label='',n=0;
+  return steps.map(s=>{
+    if(s[0]==='~'){label=s.slice(1);return ''}
+    const arrow=n++?`<i>${label?`<em>${label}</em>`:''}<b aria-hidden="true">→</b></i>`:'';
+    label='';
+    return `<div class="step">${arrow}<span>${s}</span></div>`;
+  }).join('');
+}
 function mediaHTML([s,c]){
   if(s==='slot')return `<figure class="slot"><div>${SLOT}${c}<br><span class="mono">coming soon</span></div></figure>`;
   if(s==='video')return `<figure class="slot"><div>${VSLOT}${c}<br><span class="mono">coming soon</span></div></figure>`;
@@ -546,7 +558,7 @@ function openProject(key){
    <div class="stats">${p.stats.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>
    <div class="d-sec"><h4>The problem</h4><p>${p.problem}</p></div>
    <div class="d-sec"><h4>What we built</h4><p>${p.built}</p></div>
-   <div class="d-sec"><h4>How it works</h4><div class="flow">${p.flow.map((s,j)=>j%2?`<i>${s}</i>`:`<span>${s}</span>`).join('')}</div></div>
+   <div class="d-sec"><h4>How it works</h4><div class="flow">${flowHTML(p.flow)}</div></div>
    ${p.mine?`<div class="d-sec mine"><h4>What I did</h4><ul>${p.mine.map(m=>`<li>${m}</li>`).join('')}</ul></div>`:''}
    ${p.hard?`<div class="d-sec"><h4>Hard parts</h4><div class="hard">${p.hard.map(([a,b])=>`<div><b>${a}</b><p>${b}</p></div>`).join('')}</div></div>`:''}
    <div class="d-sec"><h4>Photos &amp; video</h4><div class="media">${p.media.map(mediaHTML).join('')}</div></div>
