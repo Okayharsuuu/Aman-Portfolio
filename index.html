@@ -310,13 +310,13 @@ section.block{padding-top:120px}
     </div>
 
 
-    <button class="highlight" data-key="aerosense" aria-label="Open AeroSense VR Drone">
-      <div class="hl-pic"><img src="assets/aerosense/drone.jpg" alt="The AeroSense drone with its gimbal camera, next to a Meta Quest 3 headset"></div>
+    <button class="highlight" data-key="swarm" aria-label="Open Drone Swarm Formation Flight">
+      <div class="hl-pic"><img src="assets/swarm/flight.jpg" alt="Pluto drones in the air during a test flight"></div>
       <div class="hl-body">
         <span class="hl-kicker">Latest project</span>
-        <h2>AeroSense VR Drone</h2>
-        <p>A drone that shows its operator where people are, even behind a wall. Look through its camera by turning your head in a Meta Quest 3, or stay in your own room and see every person it finds outlined where they really stand.</p>
-        <div class="hl-foot"><div class="chips"><span>Meta Quest 3</span><span>NVIDIA Jetson</span><span>YOLOv8</span><span>SAM2</span></div><span class="hl-go">See how it works <span aria-hidden="true">→</span></span></div>
+        <h2>Drone Swarm Formation Flight</h2>
+        <p>Four Pluto 1.2 drones flying a wave in a line and in a circle, indoors without GPS, holding position to within a few centimetres.</p>
+        <div class="hl-foot"><div class="chips"><span>Pluto 1.2</span><span>MagisV2</span><span>Kalman filter</span><span>AprilTag</span></div><span class="hl-go">See how it works <span aria-hidden="true">→</span></span></div>
       </div>
     </button>
 
@@ -355,6 +355,7 @@ section.block{padding-top:120px}
       </div>
       <div>
         <h3 class="col-title">Competitions</h3>
+        <div class="card"><span class="date mono">Dec 2026</span><h3>Inter IIT Tech Meet 15.0</h3><p>Drona Aviation's Mid Prep problem statement: synchronised swarm flight with Pluto 1.2 drones. We flew both formations on four real drones.</p></div>
         <div class="card"><span class="date mono">Mar 2026 · Bengaluru</span><h3>ISRO IROC-U 2026</h3><p>ISRO's robotics challenge for university teams. We built an autonomous drone with a docking and charging station, designed to fly where GPS is not available.</p><span class="badge">Advanced to Round 3</span></div>
       </div>
     </div>
@@ -406,7 +407,25 @@ const SLOT=`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width=
 const VSLOT=`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>`;
 
 const PROJECTS=[
-{key:'aerosense',f:'aerial',area:'Aerial & VR',big:true,live:true,
+{key:'swarm',f:'aerial',area:'Swarm & flight control',big:true,live:true,
+ title:'Drone Swarm Formation Flight',
+ line:'Four palm-sized Pluto 1.2 drones flying as one, indoors without GPS: a travelling wave along a line, then around a circle.',
+ role:'Camera localization, simulation, swarm safety features and hardware',
+ when:'Dec 2026',team:'6',img:'assets/swarm/flight.jpg',imgAlt:'Pluto drones in the air during a test flight',
+ tags:['Pluto 1.2','MagisV2 firmware','C / C++','Python','Kalman filter','AprilTag','OpenCV','Gazebo SITL','Docker'],
+ stats:[['4','drones flying together'],['1–3 cm','tracking error on real drones (RMS)'],['under 1 cm','on-board estimate vs camera'],['2','formations: line and circle']],
+ problem:'Drona Aviation asked for a swarm of Pluto drones that flies set formations in step: a line with a wave running along it, and a circle doing the same. It had to work in simulation and on real drones, correct its own drift, keep the drones apart and fail safely. Indoors there is no GPS, the IMU loses position within seconds, the barometer and compass wander, and the stock firmware was not built for this.',
+ built:'One overhead camera reads an AprilTag on each drone. A laptop plans the paths, keeps the drones in step and sends each one its position fix and next waypoint over Wi-Fi. On the drone, our rebuilt MagisV2 firmware combines those fixes with its own IMU and barometer and flies the path itself.',
+ flow:['overhead camera','30 fps, 1080p','AprilTag pose','position and heading','laptop: plan, sync, safety','MSP over Wi-Fi','firmware: Kalman fusion','position and velocity loops','motors'],
+ mine:['Camera localization: finding each drone and its heading from the overhead camera','Simulation of the swarm before flying the real drones','Safety features for the swarm','The hardware side of the drones'],
+ hard:[
+  ['Camera fixes arrive late','A fix reaches the drone about 100 ms after the picture is taken. The drone applies it at the moment of capture and replays its own motion forward to now.'],
+  ['Sensors that drift indoors','The IMU, barometer and compass all wander. The drone fuses them with the camera in a Kalman filter, so error does not build up.'],
+  ['Flaws in the stock firmware','Motor mixing lost control at the limits and lift changed as the battery drained. We fixed both inside MagisV2.'],
+  ['Flying four drones safely','Checks run before any drone arms. In flight a monitor can hold the swarm, land one drone or land all.']],
+ media:[['assets/swarm/flight.jpg','Test flight'],['assets/swarm/overhead.jpg','What the overhead camera sees'],['assets/swarm/system.jpg','How the system connects'],['assets/swarm/line.jpg','Task 1: flown paths, line formation'],['assets/swarm/circle.jpg','Task 2: flown paths, circle formation'],['assets/swarm/wave.jpg','Height over time: the travelling wave'],['https://drive.google.com/drive/folders/1UXe_4rSDxj28dyWvqCwYqRDqghnfMXZg?usp=sharing','Watch the flight video']],
+ links:[]},
+{key:'aerosense',f:'aerial',area:'Aerial & VR',
  title:'AeroSense VR Drone',
  line:'Shows a drone operator where people are, even behind a wall. Look through the drone\'s camera by turning your head, or stay in your own room and see every detected person outlined where they really stand.',
  role:'Hardware, CAD and hardware-software integration, and a hand in everything else',
